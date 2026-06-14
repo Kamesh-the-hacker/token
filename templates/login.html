@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ZYR Secure Login</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #020617, #1e293b);
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+/* CARD */
+.card {
+  background:#020617;
+  padding:35px;
+  border-radius:18px;
+  width:360px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.7);
+  text-align:center;
+}
+
+/* LOGO */
+.logo {
+  font-size:22px;
+  font-weight:bold;
+  color:#38bdf8;
+  margin-bottom:20px;
+}
+
+/* INPUT */
+input {
+  width:100%;
+  padding:12px;
+  margin-top:12px;
+  border-radius:10px;
+  border:1px solid #334155;
+  background:#0f172a;
+  color:white;
+  outline:none;
+}
+
+/* BUTTON */
+button {
+  width:100%;
+  padding:12px;
+  margin-top:20px;
+  background:linear-gradient(135deg,#2563eb,#3b82f6);
+  border:none;
+  border-radius:10px;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:hover {
+  opacity:0.9;
+}
+
+/* FOOTER */
+.footer {
+  margin-top:15px;
+  font-size:12px;
+  color:#94a3b8;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="logo">🔐 ZYR Secure</div>
+
+<h2>Sign in</h2>
+<p style="color:#94a3b8;">Access your dashboard</p>
+
+<form action="/login" method="GET">
+  <input type="text" name="username" placeholder="Username" required>
+  <input type="password" name="password" placeholder="Password" required>
+
+  <!-- hidden redirect param -->
+  <input type="hidden" name="next" value="/dashboard">
+
+  <button type="submit">Login</button>
+</form>
+
+<div class="footer">
+Forgot password? • Contact support
+</div>
+
+</div>
+
+</body>
+</html>
